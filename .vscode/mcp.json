@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "mailmcp": {
+      "type": "http",
+      "url": "http://localhost:3272/mcp",
+      "headers": {
+        "Authorization": "Bearer 8c0b2cf0-df9c-43a0-8607-0a503b9168b0"
+      }
+    }
+  }
+}
